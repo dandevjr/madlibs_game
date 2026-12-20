@@ -6,6 +6,7 @@ A project repository for madlibs_game.
 
 - `LICENSE`
 - `Madlibsgame.java`
+- `README.md`
 - `furry/`
 - `fury/`
 
